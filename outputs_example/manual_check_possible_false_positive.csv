@@ -1,0 +1,2 @@
+﻿paper_id,pdf_id,pdf_path,file_name,title,abstract,extracted_text_preview,text_quality,text_length,final_engine,p_yes,semantic_decision,hit_polyamide_any,hit_experiment_context,hit_exclusion_context,rule_model_decision
+S004,4,sample_pdfs/example_004.pdf,example_004.pdf,A review of aramid fiber applications,The paper reviews commercial applications of aramid fiber.,This overview summarizes aramid fiber composites and aging behavior without new experimental synthesis data.,usable,760,sample,0.48,manual_check,True,True,True,manual_check_possible_false_positive

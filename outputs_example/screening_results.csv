@@ -1,0 +1,6 @@
+﻿paper_id,pdf_id,pdf_path,file_name,title,text_quality,text_length,final_engine,p_yes,semantic_decision,hit_polyamide_any,hit_experiment_context,hit_exclusion_context,rule_model_decision
+S001,1,sample_pdfs/example_001.pdf,example_001.pdf,Synthesis and characterization of aliphatic polyamides,usable,1200,sample,0.86,include_candidate,True,True,False,include_high_confidence
+S002,2,sample_pdfs/example_002.pdf,example_002.pdf,Nylon 6 membrane nanocomposite for filtration,usable,980,sample,0.72,include_candidate,True,False,True,manual_check_borderline
+S003,3,sample_pdfs/example_003.pdf,example_003.pdf,Polyester thermal behavior study,usable,900,sample,0.66,include_candidate,False,True,False,exclude_no_polyamide_keyword
+S004,4,sample_pdfs/example_004.pdf,example_004.pdf,A review of aramid fiber applications,usable,760,sample,0.48,manual_check,True,True,True,manual_check_possible_false_positive
+S005,5,sample_pdfs/example_005.pdf,example_005.pdf,Low-score polyamide synthesis note,usable,700,sample,0.34,exclude,True,True,False,manual_check_low_score_but_experiment

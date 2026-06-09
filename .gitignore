@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venv_*/
+
+# Local environments and secrets
+.env
+.env.*
+token*
+api_key*
+*token*
+*api_key*
+
+# Raw or private data
+downloaded_pdfs/
+raw_pdfs/
+*.pdf
+data/raw/
+data/private/
+local_private/
+
+# Large generated artifacts
+*.jsonl
+*.pkl
+*.npy
+*.joblib
+outputs_full/
+paper_semantic_screening_*.csv
+pdf_text_*.csv
+pdf_extract_failed.csv
+filtered_*.csv
+preview_top*.csv
+semantic_screening_*.csv
+training_label_pool*.csv
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
